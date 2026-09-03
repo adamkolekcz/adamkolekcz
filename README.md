@@ -1,35 +1,30 @@
-<div align="center">
-
 # Adam Kolek
 
-**Co-founder of [Catermink](https://catermink.com)** — building the operating system for caterers
+Building **[Talerie](https://talerie.com)** and **[Catermink](https://catermink.com)**: product, full-stack, and the infrastructure underneath.
 
-<p>
-  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"></a>
-  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></a>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
-  <a href="https://www.prisma.io"><img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"></a>
-  <a href="https://turso.tech"><img src="https://img.shields.io/badge/Turso-1EBD9A?style=for-the-badge&logo=turso&logoColor=white" alt="Turso"></a>
-  <a href="https://sentry.io"><img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"></a>
-  <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a>
-</p>
-
-</div>
+TypeScript · Next.js · React · Tailwind · Postgres, shipped on Vercel.
 
 ---
 
-I'm Adam — co-founder of **Catermink**. I work across the whole thing: product decisions, the full-stack app, and the infrastructure it runs on.
+### 📖 [Talerie →](https://talerie.com) · live
 
-### 🍽 [Catermink →](https://catermink.com) — live in production
+A gallery of tales: public-domain fairy tales (Grimm, Andersen, Perrault) free to read, no account, in seven languages (`en de fr es pt cs pl`).
 
-Used by real catering businesses today. Inquiries, PDF quotes, client and event management, staff scheduling — each business gets its own isolated workspace. Built on Next.js 16, Turso/libSQL, Prisma, Sentry and Vercel.
+Every tale is a retelling in contemporary language, readable aloud in one bedtime session, with its public-domain provenance recorded. Source texts move from Gutenberg and Wikisource through a scripted pipeline into an editorial queue, and nothing reaches a reader without a deliberate Publish. Printable coloring pages are a second content type.
 
-### 📐 How it's built
+No cookie banner, because there is nothing to consent to: cookieless analytics, one functional cookie for a language choice, and nothing else.
 
-A deep dive into Catermink's architecture — multi-tenancy, data isolation, and the decisions behind it: **[Read the case study →](./catermink-case-study.md)**
+Next.js 16 · React 19 · next-intl · Drizzle · Supabase Postgres · Tailwind 4 · Playwright
+
+### 🍽 [Catermink →](https://catermink.com) · live, used by real caterers
+
+The operating system for catering businesses: inquiries, PDF quotes, clients and events, staff scheduling. Each business gets its own isolated workspace.
+
+Next.js 16 · Prisma · Turso/libSQL · Sentry · Vercel
+
+**[Architecture case study →](./catermink-case-study.md)**: multi-tenancy, data isolation, and the decisions behind them.
 
 ### ✉ Get in touch
 
-- **Email** — adam@catermink.com
-- **LinkedIn** — [personal](https://www.linkedin.com/in/adamkolek/) · [Catermink](https://www.linkedin.com/company/catermink)
+- **Email:** adam@catermink.com
+- **LinkedIn:** [personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/) · [Catermink](https://www.linkedin.com/company/catermink)
