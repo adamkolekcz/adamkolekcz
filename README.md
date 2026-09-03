@@ -6,7 +6,7 @@ TypeScript · Next.js · React · Tailwind · Postgres, shipped on Vercel.
 
 ---
 
-### 📖 [Talerie →](https://talerie.com) · live
+### 📖 [Talerie →](https://talerie.com) live
 
 A gallery of tales: public-domain fairy tales (Grimm, Andersen, Perrault) free to read, no account, in seven languages (`en de fr es pt cs pl`).
 
@@ -16,15 +16,15 @@ No cookie banner, because there is nothing to consent to: cookieless analytics, 
 
 Next.js 16 · React 19 · next-intl · Drizzle · Supabase Postgres · Tailwind 4 · Playwright
 
-### 🍽 [Catermink →](https://catermink.com) · live, used by real caterers
+### 🍽 [Catermink →](https://catermink.com) live, used by real caterers
 
 The operating system for catering businesses: inquiries, PDF quotes, clients and events, staff scheduling. Each business gets its own isolated workspace.
 
 Next.js 16 · Prisma · Turso/libSQL · Sentry · Vercel
 
-**[Architecture case study →](./catermink-case-study.md)**: multi-tenancy, data isolation, and the decisions behind them.
+**[Architecture case study →](./catermink-case-study.md)** multi-tenancy, data isolation, and the decisions behind them.
 
 ### ✉ Get in touch
 
-- **Email:** adam@catermink.com
-- **LinkedIn:** [personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/) · [Catermink](https://www.linkedin.com/company/catermink)
+- **Email:** adam@talerie.com
+- **LinkedIn:** [Personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/) · [Catermink](https://www.linkedin.com/company/catermink)
