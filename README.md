@@ -1,6 +1,8 @@
 # Adam Kolek
 
-Building **[Talerie](https://talerie.com)** and **[Catermink](https://catermink.com)**: product, full-stack, and the infrastructure underneath.
+E-mail marketing and automation for online shops: deliverability, templates, segmentation and automated flows that sell on their own. **[adamkolek.com →](https://adamkolek.com/)**
+
+I also build **[Talerie](https://talerie.com)**: product, full-stack, and the infrastructure underneath.
 
 TypeScript · Next.js · React · Tailwind · Postgres, shipped on Vercel.
 
@@ -16,7 +18,7 @@ No cookie banner, because there is nothing to consent to: cookieless analytics, 
 
 Next.js 16 · React 19 · next-intl · Drizzle · Supabase Postgres · Tailwind 4 · Playwright
 
-### 🍽 [Catermink →](https://catermink.com) live, used by real caterers
+### 🍽 [Catermink →](https://catermink.com) co-founded, no longer in active development
 
 The operating system for catering businesses: inquiries, PDF quotes, clients and events, staff scheduling. Each business gets its own isolated workspace.
 
@@ -26,5 +28,6 @@ Next.js 16 · Prisma · Turso/libSQL · Sentry · Vercel
 
 ### ✉ Get in touch
 
-- **Email:** adam@talerie.com
-- **LinkedIn:** [Personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/) · [Catermink](https://www.linkedin.com/company/catermink)
+- **E-mail marketing:** [adamkolek.com](https://adamkolek.com/) · hello@adamkolek.com
+- **Talerie:** adam@talerie.com
+- **LinkedIn:** [Personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/)
