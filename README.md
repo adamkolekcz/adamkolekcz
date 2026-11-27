@@ -18,14 +18,6 @@ No cookie banner, because there is nothing to consent to: cookieless analytics, 
 
 Next.js 16 · React 19 · next-intl · Drizzle · Supabase Postgres · Tailwind 4 · Playwright
 
-### 🍽 [Catermink →](https://catermink.com) co-founded, no longer in active development
-
-The operating system for catering businesses: inquiries, PDF quotes, clients and events, staff scheduling. Each business gets its own isolated workspace.
-
-Next.js 16 · Prisma · Turso/libSQL · Sentry · Vercel
-
-**[Architecture case study →](./catermink-case-study.md)** multi-tenancy, data isolation, and the decisions behind them.
-
 ### ✉ Get in touch
 
 - **E-mail marketing:** [adamkolek.com](https://adamkolek.com/) · hello@adamkolek.com
