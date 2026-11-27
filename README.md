@@ -20,6 +20,6 @@ Next.js 16 · React 19 · next-intl · Drizzle · Supabase Postgres · Tailwind 
 
 ### ✉ Get in touch
 
-- **E-mail marketing:** [adamkolek.com](https://adamkolek.com/) · hello@adamkolek.com
+- **E-mail marketing:** [adamkolek.com](https://adamkolek.com/) · marketing@adamkolek.com
 - **Talerie:** adam@talerie.com
 - **LinkedIn:** [Personal](https://www.linkedin.com/in/adamkolek/) · [Talerie](https://www.linkedin.com/company/readtalerie/)
